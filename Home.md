@@ -8,4 +8,5 @@ Useful links for cross-compiling using **CMake**:
 
 Compiling **audiowaveform**:
 
- * https://aur.archlinux.org/packages/audiowaveform
+ * https://aur.archlinux.org/packages/audiowaveform (ArchLinux)
+ * https://github.com/trint-it/trint-audiowaveform (Docker)
