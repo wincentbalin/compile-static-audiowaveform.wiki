@@ -1,6 +1,6 @@
 Welcome to the compile-static-audiowaveform wiki!
 
-Useful links for cross-compiling using CMake:
+Useful links for cross-compiling using **CMake**:
 
  * https://bitbucket.org/multicoreware/x265/wiki/CrossCompile
  * https://github.com/FreeRDP/FreeRDP/wiki/Compilation
